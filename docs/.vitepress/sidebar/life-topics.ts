@@ -14,6 +14,16 @@ export const lifeTopicsSidebar: DefaultTheme.SidebarItem[] = [
           },
         ],
       },
+      {
+        text: '学习与成长',
+        collapsed: false,
+        items: [
+          {
+            text: '面向真实场景的最小充分英语表达：一次西湖问路经历的复盘',
+            link: '/life-topics/growth/minimal-sufficient-english',
+          },
+        ],
+      },
     ],
   },
 ];
