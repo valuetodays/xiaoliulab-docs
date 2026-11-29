@@ -1,7 +1,7 @@
 ---
 layout: home
 pageClass: lab-home site-home
-lastUpdated: 2026-11-29T20:47:40+08:00
+lastUpdated: 2026-11-29T22:59:41+08:00
 
 hero:
   name: 小刘实验室
