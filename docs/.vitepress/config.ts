@@ -42,6 +42,9 @@ export default defineConfig({
   description: '记录真实实验、真实验证与持续迭代的技术和金融实践。',
   base: '/',
   lastUpdated: true,
+  router: {
+    prefetchLinks: false,
+  },
   head: [
     ['link', { rel: 'icon', href: '/favicon.ico' }],
     ['script', {}, getPageModeInitScript()],
