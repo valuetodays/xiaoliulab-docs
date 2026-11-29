@@ -30,6 +30,7 @@ const sitemapExcludedPaths = [
   'lab-tech-exploration/https-certificate-secondary-validation-dns-timeout',
   'lab-technology/tdxquant/flask-service',
   'orientations/',
+  'lab-fortune/lab-finance-exploration/AGENTS',
   ...corePrinciples.map(({ code }) => `orientations/${code}`),
 ];
 
