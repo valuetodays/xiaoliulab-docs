@@ -10,7 +10,7 @@ export interface CorePrincipleDefinition {
 export const corePrinciples: CorePrincipleDefinition[] = [
   {
     code: 'boundary',
-    lastUpdated: '2026-11-10T12:43:38+08:00',
+    lastUpdated: '2026-11-29T13:09:21+08:00',
     name: '边界',
     color: '#409EFF',
     description: '遇到复杂系统，先想清楚谁和谁应该分开，以及各自负责什么。',
@@ -45,14 +45,14 @@ export const corePrinciples: CorePrincipleDefinition[] = [
   },
   {
     code: 'evolution',
-    lastUpdated: '2026-11-20T18:48:58+08:00',
+    lastUpdated: '2026-11-29T13:09:21+08:00',
     name: '演进',
     color: '#00A6A6',
     description: '接受当前结论并非最终答案，在保留历史的基础上持续修正和演进。',
   },
   {
     code: 'falsification',
-    lastUpdated: '2026-11-10T12:43:38+08:00',
+    lastUpdated: '2026-11-29T13:09:21+08:00',
     name: '反证',
     color: '#F56C6C',
     description: '方案形成后，不只验证它为什么成立，也主动寻找能够推翻它的反例、极端场景和隐藏假设。',
