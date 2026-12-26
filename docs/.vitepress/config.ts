@@ -3,6 +3,7 @@ import { defineConfig, type HeadConfig } from 'vitepress';
 import { corePrinciples, getCorePrincipleLastUpdated } from './data/core-principles';
 import { articleMetadataPlugin } from './markdown/article-metadata';
 import { aboutMeSidebar } from './sidebar/about-me';
+import { labAiPracticeSidebar } from './sidebar/lab-ai-practice';
 import { labBeyondCodeSidebar } from './sidebar/lab-beyond-code';
 import { deepDrawdownSidebar } from './sidebar/lab-fortune/deep-drawdown';
 import { experimentsSidebar } from './sidebar/lab-fortune/experiments';
@@ -192,6 +193,11 @@ export default defineConfig({
       { text: '首页', link: '/' },
       { text: '微信支付', link: '/wechat/' },
       { component: 'MegaMenuTrigger', props: { text: '技术' } },
+      {
+        text: 'AI 实践',
+        link: '/lab-ai-practice/',
+        activeMatch: '^/lab-ai-practice/',
+      },
       { component: 'MegaMenuTrigger', props: { text: '金融' } },
       {
         text: '证券工程',
@@ -215,6 +221,7 @@ export default defineConfig({
       '/about-me/': aboutMeSidebar,
       '/securities/': securitiesSidebar,
       '/life-topics/': lifeTopicsSidebar,
+      '/lab-ai-practice/': labAiPracticeSidebar,
       '/lab-tech-exploration/': labTechExplorationSidebar,
       '/lab-beyond-code/': labBeyondCodeSidebar,
       '/wechat/': wechatSidebar,
