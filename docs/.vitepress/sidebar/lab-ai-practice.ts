@@ -13,6 +13,15 @@ export const labAiPracticeSidebar: DefaultTheme.SidebarItem[] = [
           { text: '业务场景清单', link: '/lab-ai-practice/pointgrain/business-scenarios' },
         ],
       },
+      {
+        text: 'EnvShelf',
+        collapsed: false,
+        items: [
+          { text: '项目介绍', link: '/lab-ai-practice/envshelf/introduction' },
+          { text: '性能优化', link: '/lab-ai-practice/envshelf/performance-optimization' },
+          { text: 'CI 优化', link: '/lab-ai-practice/envshelf/ci-optimization' },
+        ],
+      },
     ],
   },
 ];
