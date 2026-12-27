@@ -1,0 +1,368 @@
+{
+  "provenance": {
+    "baseline": "https://github.com/valuetodays/envshelf/blob/v0.0.2/docs/testing/phase-07-perf-03-03-stability.md",
+    "activities": "https://github.com/valuetodays/envshelf/blob/v0.0.2/docs/testing/phase-07-perf-03-04-activity-index.md",
+    "bulk": "https://github.com/valuetodays/envshelf/blob/v0.0.2/docs/testing/phase-07-perf-03-05-bulk-variable-read.md",
+    "u02": "https://github.com/valuetodays/envshelf/blob/v0.0.2/docs/testing/phase-07-closeout.md",
+    "comparison": "https://github.com/valuetodays/envshelf/blob/v0.0.2/docs/testing/phase-07-perf-03-07-matched-regression-plan.md"
+  },
+  "baseline": [
+    {
+      "bucket": "0–5",
+      "cycles": 50,
+      "cpu": 5.503,
+      "rss": 22.258,
+      "db": 3.902,
+      "reqs": 14.393,
+      "handler": 5.322
+    },
+    {
+      "bucket": "5–10",
+      "cycles": 50,
+      "cpu": 7.819,
+      "rss": 22.562,
+      "db": 4.039,
+      "reqs": 21.707,
+      "handler": 4.817
+    },
+    {
+      "bucket": "10–15",
+      "cycles": 50,
+      "cpu": 8.1,
+      "rss": 22.577,
+      "db": 4.176,
+      "reqs": 21.697,
+      "handler": 5.122
+    },
+    {
+      "bucket": "15–20",
+      "cycles": 50,
+      "cpu": 8.131,
+      "rss": 22.533,
+      "db": 4.312,
+      "reqs": 21.673,
+      "handler": 5.194
+    },
+    {
+      "bucket": "20–25",
+      "cycles": 50,
+      "cpu": 8.317,
+      "rss": 22.506,
+      "db": 4.449,
+      "reqs": 21.711,
+      "handler": 5.333
+    },
+    {
+      "bucket": "25–30",
+      "cycles": 50,
+      "cpu": 8.541,
+      "rss": 22.553,
+      "db": 4.586,
+      "reqs": 21.655,
+      "handler": 5.569
+    },
+    {
+      "bucket": "30–35",
+      "cycles": 50,
+      "cpu": 8.568,
+      "rss": 22.503,
+      "db": 4.723,
+      "reqs": 21.636,
+      "handler": 5.497
+    },
+    {
+      "bucket": "35–40",
+      "cycles": 50,
+      "cpu": 8.707,
+      "rss": 22.533,
+      "db": 4.859,
+      "reqs": 21.669,
+      "handler": 5.592
+    },
+    {
+      "bucket": "40–45",
+      "cycles": 50,
+      "cpu": 9.041,
+      "rss": 22.595,
+      "db": 4.996,
+      "reqs": 21.638,
+      "handler": 5.821
+    },
+    {
+      "bucket": "45–50",
+      "cycles": 50,
+      "cpu": 9.215,
+      "rss": 22.592,
+      "db": 5.133,
+      "reqs": 21.675,
+      "handler": 6.337
+    },
+    {
+      "bucket": "50–55",
+      "cycles": 50,
+      "cpu": 9.353,
+      "rss": 22.491,
+      "db": 5.27,
+      "reqs": 21.646,
+      "handler": 6.513
+    },
+    {
+      "bucket": "55–60",
+      "cycles": 50,
+      "cpu": 9.631,
+      "rss": 22.549,
+      "db": 5.406,
+      "reqs": 21.672,
+      "handler": 6.594
+    },
+    {
+      "bucket": "60–65",
+      "cycles": 50,
+      "cpu": 9.653,
+      "rss": 22.555,
+      "db": 5.543,
+      "reqs": 21.639,
+      "handler": 6.697
+    },
+    {
+      "bucket": "65–70",
+      "cycles": 50,
+      "cpu": 9.685,
+      "rss": 22.54,
+      "db": 5.684,
+      "reqs": 21.644,
+      "handler": 6.975
+    },
+    {
+      "bucket": "70–75",
+      "cycles": 50,
+      "cpu": 10.108,
+      "rss": 22.534,
+      "db": 5.82,
+      "reqs": 21.608,
+      "handler": 7.432
+    },
+    {
+      "bucket": "75–80",
+      "cycles": 50,
+      "cpu": 10.218,
+      "rss": 22.584,
+      "db": 5.957,
+      "reqs": 21.471,
+      "handler": 7.522
+    },
+    {
+      "bucket": "80–85",
+      "cycles": 50,
+      "cpu": 10.283,
+      "rss": 22.609,
+      "db": 6.094,
+      "reqs": 21.568,
+      "handler": 7.22
+    },
+    {
+      "bucket": "85–90",
+      "cycles": 50,
+      "cpu": 10.259,
+      "rss": 22.507,
+      "db": 6.23,
+      "reqs": 21.521,
+      "handler": 7.835
+    },
+    {
+      "bucket": "90–95",
+      "cycles": 50,
+      "cpu": 10.454,
+      "rss": 22.461,
+      "db": 6.367,
+      "reqs": 21.563,
+      "handler": 7.812
+    },
+    {
+      "bucket": "95–100",
+      "cycles": 50,
+      "cpu": 10.982,
+      "rss": 22.533,
+      "db": 6.504,
+      "reqs": 21.565,
+      "handler": 8.181
+    },
+    {
+      "bucket": "100–105",
+      "cycles": 50,
+      "cpu": 10.986,
+      "rss": 22.519,
+      "db": 6.641,
+      "reqs": 21.524,
+      "handler": 8.477
+    },
+    {
+      "bucket": "105–110",
+      "cycles": 50,
+      "cpu": 10.935,
+      "rss": 22.289,
+      "db": 6.766,
+      "reqs": 21.352,
+      "handler": 8.609
+    },
+    {
+      "bucket": "110–115",
+      "cycles": 50,
+      "cpu": 11.03,
+      "rss": 22.442,
+      "db": 6.91,
+      "reqs": 21.582,
+      "handler": 8.746
+    },
+    {
+      "bucket": "115–120",
+      "cycles": 50,
+      "cpu": 11.227,
+      "rss": 22.362,
+      "db": 7.059,
+      "reqs": 21.712,
+      "handler": 8.467
+    }
+  ],
+  "activities": [
+    {
+      "case": "latest",
+      "baseline": 33.015,
+      "time_auto": 0.224,
+      "time_guard": 0.202
+    },
+    {
+      "case": "deep_page",
+      "baseline": 68.569,
+      "time_auto": 1.118,
+      "time_guard": 1.073
+    },
+    {
+      "case": "date_range",
+      "baseline": 31.248,
+      "time_auto": 0.23,
+      "time_guard": 0.219
+    },
+    {
+      "case": "absent_actor",
+      "baseline": 2.854,
+      "time_auto": 58.94,
+      "time_guard": 2.842
+    }
+  ],
+  "bulk": [
+    {
+      "operation": "export",
+      "reference": 10.057425,
+      "optimized": 2.34655
+    },
+    {
+      "operation": "reveal",
+      "reference": 9.274125,
+      "optimized": 1.643875
+    },
+    {
+      "operation": "compare",
+      "reference": 20.5876,
+      "optimized": 4.0955
+    }
+  ],
+  "u02": [
+    {
+      "variables": 10,
+      "clients": 1,
+      "passed": "50/50",
+      "bytes": 240,
+      "elapsed": 102.237,
+      "rps": 489.06,
+      "p50": 1.695,
+      "p95": 2.21,
+      "max": 16.628
+    },
+    {
+      "variables": 10,
+      "clients": 5,
+      "passed": "50/50",
+      "bytes": 240,
+      "elapsed": 65.224,
+      "rps": 766.59,
+      "p50": 4.149,
+      "p95": 11.119,
+      "max": 14.812
+    },
+    {
+      "variables": 100,
+      "clients": 1,
+      "passed": "50/50",
+      "bytes": 2400,
+      "elapsed": 153.348,
+      "rps": 326.06,
+      "p50": 2.52,
+      "p95": 3.695,
+      "max": 20.645
+    },
+    {
+      "variables": 100,
+      "clients": 5,
+      "passed": "50/50",
+      "bytes": 2400,
+      "elapsed": 119.691,
+      "rps": 417.74,
+      "p50": 9.873,
+      "p95": 27.972,
+      "max": 36.749
+    },
+    {
+      "variables": 1000,
+      "clients": 1,
+      "passed": "50/50",
+      "bytes": 24000,
+      "elapsed": 531.086,
+      "rps": 94.15,
+      "p50": 9.658,
+      "p95": 10.504,
+      "max": 40.14
+    },
+    {
+      "variables": 1000,
+      "clients": 5,
+      "passed": "50/50",
+      "bytes": 24000,
+      "elapsed": 519.755,
+      "rps": 96.2,
+      "p50": 35.063,
+      "p95": 133.821,
+      "max": 177.387
+    }
+  ],
+  "comparison": {
+    "old": [
+      5.503,
+      7.819,
+      8.1,
+      8.131,
+      8.317,
+      8.541,
+      8.568,
+      8.707,
+      9.041,
+      9.215,
+      9.353,
+      9.631
+    ],
+    "candidate": [
+      4.034,
+      5.344,
+      5.32,
+      5.352,
+      5.304,
+      5.345,
+      5.4,
+      5.465,
+      5.364,
+      5.35,
+      5.336,
+      5.354
+    ]
+  }
+}

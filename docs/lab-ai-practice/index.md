@@ -64,8 +64,8 @@ GitHub：[valuetodays/pointgrain](https://github.com/valuetodays/pointgrain)
 首个正式发行版 [v0.0.2](https://github.com/valuetodays/envshelf/releases/tag/v0.0.2) 已发布，代码、设计文档、性能实验记录及 Docker 镜像均已公开。
 
 - [EnvShelf：一次轻量级环境变量管理工具的研发实践](/lab-ai-practice/envshelf/introduction)
-- [一个轻量级软件需要怎样的性能优化？](/lab-ai-practice/envshelf/performance-optimization)
-- [当一次 CI 需要等待 95 分钟](/lab-ai-practice/envshelf/ci-optimization)
+- [一个轻量级软件需要怎样的性能优化？—— EnvShelf 的性能研发实践](/lab-ai-practice/envshelf/performance-optimization)
+- [当一次 CI 需要等待 95 分钟—— EnvShelf 的 CI 优化实践](/lab-ai-practice/envshelf/ci-optimization)
 
 GitHub：[valuetodays/envshelf](https://github.com/valuetodays/envshelf)
 

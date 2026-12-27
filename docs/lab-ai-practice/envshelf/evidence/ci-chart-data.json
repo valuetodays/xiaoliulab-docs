@@ -1,0 +1,2730 @@
+{
+  "source": {
+    "basis": "GitHub Actions run_started_at → updated_at for workflows, jobs started_at → completed_at, timestamps rounded to seconds. #580 recorded execution critical path plan start to CI Gate completion = 5730s.",
+    "policy": "https://github.com/valuetodays/envshelf/blob/v0.0.2/tools/ci/detect-changes.py",
+    "workflow": "https://github.com/valuetodays/envshelf/blob/v0.0.2/.github/workflows/ci.yml",
+    "task": "https://github.com/valuetodays/envshelf/blob/v0.0.2/docs/tasks/ci-004-layered-validation.md",
+    "baseline": "https://github.com/valuetodays/envshelf/blob/v0.0.2/docs/testing/ci-004-baseline.md"
+  },
+  "runs": [
+    {
+      "number": 580,
+      "name": "Foundation",
+      "id": 51932835046,
+      "event": "push",
+      "head_sha": "126a5cc0cc5064654b33ed0a005e8679a8b2c9c6",
+      "url": "https://github.com/valuetodays/envshelf/actions/runs/51932835046",
+      "start": "2026-12-26T10:11:00Z",
+      "end": "2026-12-26T11:46:38Z",
+      "result": "success",
+      "elapsed_s": 5738
+    },
+    {
+      "number": 595,
+      "name": "Foundation",
+      "id": 51988415918,
+      "event": "pull_request",
+      "head_sha": "c5068409189e7ab16dd8348ccaa7b46e88613bd6",
+      "url": "https://github.com/valuetodays/envshelf/actions/runs/51988415918",
+      "start": "2026-12-26T18:16:11Z",
+      "end": "2026-12-26T18:21:15Z",
+      "result": "success",
+      "elapsed_s": 304
+    },
+    {
+      "number": 596,
+      "name": "Foundation",
+      "id": 51989488036,
+      "event": "push",
+      "head_sha": "9f9cf82dea094ffcc6e4016db3b91688a87ca3f8",
+      "url": "https://github.com/valuetodays/envshelf/actions/runs/51989488036",
+      "start": "2026-12-26T18:24:54Z",
+      "end": "2026-12-26T18:29:54Z",
+      "result": "success",
+      "elapsed_s": 300
+    },
+    {
+      "number": 597,
+      "name": "Foundation",
+      "id": 51989576931,
+      "event": "pull_request",
+      "head_sha": "4c122874a6b386709e36c04b00e26070e1efff43",
+      "url": "https://github.com/valuetodays/envshelf/actions/runs/51989576931",
+      "start": "2026-12-26T18:25:36Z",
+      "end": "2026-12-26T18:29:31Z",
+      "result": "success",
+      "elapsed_s": 235
+    },
+    {
+      "number": 605,
+      "name": "Foundation / auto",
+      "id": 52073654792,
+      "event": "push",
+      "head_sha": "b060265944dba3a92b31a5ab6055a76600e1e1a4",
+      "url": "https://github.com/valuetodays/envshelf/actions/runs/52073654792",
+      "start": "2026-12-27T07:14:01Z",
+      "end": "2026-12-27T07:22:26Z",
+      "result": "success",
+      "elapsed_s": 505
+    },
+    {
+      "number": 607,
+      "name": "Foundation / auto",
+      "id": 52078310307,
+      "event": "push",
+      "head_sha": "810d6dbfc76b787999807a61e83de35e43e9c63a",
+      "url": "https://github.com/valuetodays/envshelf/actions/runs/52078310307",
+      "start": "2026-12-27T07:59:15Z",
+      "end": "2026-12-27T07:59:47Z",
+      "result": "success",
+      "elapsed_s": 32
+    },
+    {
+      "number": 12,
+      "name": "Docker Hub publication",
+      "id": 52069982177,
+      "event": "push",
+      "head_sha": "ceb91c53584a06b0e260b20761d9038a2441fcbe",
+      "url": "https://github.com/valuetodays/envshelf/actions/runs/52069982177",
+      "start": "2026-12-27T06:38:23Z",
+      "end": "2026-12-27T07:07:06Z",
+      "result": "cancelled",
+      "elapsed_s": 1723
+    },
+    {
+      "number": 13,
+      "name": "Docker Hub publication",
+      "id": 52074676212,
+      "event": "push",
+      "head_sha": "b060265944dba3a92b31a5ab6055a76600e1e1a4",
+      "url": "https://github.com/valuetodays/envshelf/actions/runs/52074676212",
+      "start": "2026-12-27T07:23:42Z",
+      "end": "2026-12-27T07:50:32Z",
+      "result": "success",
+      "elapsed_s": 1610
+    },
+    {
+      "number": 591,
+      "name": "Foundation",
+      "id": 51971785717,
+      "event": "push",
+      "head_sha": "9dac82ba91cb085a1ef2be379e1507e5fa745004",
+      "url": "https://github.com/valuetodays/envshelf/actions/runs/51971785717",
+      "start": "2026-12-26T15:58:51Z",
+      "end": "2026-12-26T17:40:52Z",
+      "result": "success",
+      "elapsed_s": 6121
+    },
+    {
+      "number": 592,
+      "name": "Foundation",
+      "id": 51972320717,
+      "event": "pull_request",
+      "head_sha": "8e06ef9cb54f14e45d6423dbabb3ccae5ed61e28",
+      "url": "https://github.com/valuetodays/envshelf/actions/runs/51972320717",
+      "start": "2026-12-26T16:03:11Z",
+      "end": "2026-12-26T16:34:25Z",
+      "result": "success",
+      "elapsed_s": 1874
+    },
+    {
+      "number": 594,
+      "name": "Foundation",
+      "id": 51985350825,
+      "event": "pull_request",
+      "head_sha": "d047229808cf02880433b484f5dceb9450504817",
+      "url": "https://github.com/valuetodays/envshelf/actions/runs/51985350825",
+      "start": "2026-12-26T17:51:01Z",
+      "end": "2026-12-26T17:59:51Z",
+      "result": "success",
+      "elapsed_s": 530
+    }
+  ],
+  "jobs_580": [
+    {
+      "name": "plan",
+      "id": 160565535909,
+      "result": "success",
+      "start": "2026-12-26T10:11:08Z",
+      "end": "2026-12-26T10:11:14Z",
+      "elapsed_s": 6,
+      "offset_s": 8,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 2
+        },
+        {
+          "name": "Test validation policy",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Detect change scope",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Check documentation encoding",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "consumers",
+      "id": 160565614448,
+      "result": "success",
+      "start": "2026-12-26T10:11:16Z",
+      "end": "2026-12-26T10:25:49Z",
+      "elapsed_s": 873,
+      "offset_s": 16,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 2
+        },
+        {
+          "name": "Pin Docker on disposable Ubuntu runner",
+          "result": "success",
+          "elapsed_s": 5
+        },
+        {
+          "name": "Run ./tools/exp-04.03/run.sh",
+          "result": "success",
+          "elapsed_s": 116
+        },
+        {
+          "name": "Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run ./tools/exp-04.05/run.sh",
+          "result": "success",
+          "elapsed_s": 344
+        },
+        {
+          "name": "Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run ./tools/exp-04.06/run.sh",
+          "result": "success",
+          "elapsed_s": 235
+        },
+        {
+          "name": "Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run ./tools/exp-04.07/run.sh",
+          "result": "success",
+          "elapsed_s": 163
+        },
+        {
+          "name": "Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "verify (windows-2025)",
+      "id": 160565614476,
+      "result": "success",
+      "start": "2026-12-26T10:11:16Z",
+      "end": "2026-12-26T11:46:31Z",
+      "elapsed_s": 5715,
+      "offset_s": 16,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 3
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 10
+        },
+        {
+          "name": "Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 6
+        },
+        {
+          "name": "Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+          "result": "success",
+          "elapsed_s": 32
+        },
+        {
+          "name": "Test Docker publication tag policy",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Check Grafana dashboard metric contract",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Install and build UI",
+          "result": "success",
+          "elapsed_s": 24
+        },
+        {
+          "name": "Check Go",
+          "result": "success",
+          "elapsed_s": 144
+        },
+        {
+          "name": "Activity Log index experiment",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Transaction diagnostics experiment",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Fixed-work CPU attribution experiment",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Bulk variable read experiment",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Race detection",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Build embedded executable",
+          "result": "success",
+          "elapsed_s": 26
+        },
+        {
+          "name": "Native smoke",
+          "result": "success",
+          "elapsed_s": 3
+        },
+        {
+          "name": "Chrome account flows",
+          "result": "success",
+          "elapsed_s": 142
+        },
+        {
+          "name": "External browser driver checks",
+          "result": "success",
+          "elapsed_s": 60
+        },
+        {
+          "name": "External browser driver against current native build",
+          "result": "success",
+          "elapsed_s": 5246
+        },
+        {
+          "name": "External browser driver against published fixture",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Phase 05 native integration",
+          "result": "success",
+          "elapsed_s": 13
+        },
+        {
+          "name": "Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Docker build and recreation",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Require selected browser driver checks",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 2
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 1
+        }
+      ]
+    },
+    {
+      "name": "verify (ubuntu-24.04)",
+      "id": 160565614480,
+      "result": "success",
+      "start": "2026-12-26T10:11:16Z",
+      "end": "2026-12-26T11:37:06Z",
+      "elapsed_s": 5150,
+      "offset_s": 16,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 6
+        },
+        {
+          "name": "Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+          "result": "success",
+          "elapsed_s": 9
+        },
+        {
+          "name": "Test Docker publication tag policy",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Check Grafana dashboard metric contract",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Install and build UI",
+          "result": "success",
+          "elapsed_s": 8
+        },
+        {
+          "name": "Check Go",
+          "result": "success",
+          "elapsed_s": 85
+        },
+        {
+          "name": "Activity Log index experiment",
+          "result": "success",
+          "elapsed_s": 49
+        },
+        {
+          "name": "Transaction diagnostics experiment",
+          "result": "success",
+          "elapsed_s": 34
+        },
+        {
+          "name": "Fixed-work CPU attribution experiment",
+          "result": "success",
+          "elapsed_s": 147
+        },
+        {
+          "name": "Bulk variable read experiment",
+          "result": "success",
+          "elapsed_s": 3
+        },
+        {
+          "name": "Race detection",
+          "result": "success",
+          "elapsed_s": 627
+        },
+        {
+          "name": "Build embedded executable",
+          "result": "success",
+          "elapsed_s": 19
+        },
+        {
+          "name": "Native smoke",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Chrome account flows",
+          "result": "success",
+          "elapsed_s": 113
+        },
+        {
+          "name": "External browser driver checks",
+          "result": "success",
+          "elapsed_s": 42
+        },
+        {
+          "name": "External browser driver against current native build",
+          "result": "success",
+          "elapsed_s": 3923
+        },
+        {
+          "name": "External browser driver against published fixture",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+          "result": "success",
+          "elapsed_s": 2
+        },
+        {
+          "name": "Phase 05 native integration",
+          "result": "success",
+          "elapsed_s": 3
+        },
+        {
+          "name": "Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Docker build and recreation",
+          "result": "success",
+          "elapsed_s": 69
+        },
+        {
+          "name": "Require selected browser driver checks",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Post Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "import",
+      "id": 160565614488,
+      "result": "success",
+      "start": "2026-12-26T10:11:16Z",
+      "end": "2026-12-26T10:17:30Z",
+      "elapsed_s": 374,
+      "offset_s": 16,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run ./tools/exp-04.04/run.sh",
+          "result": "success",
+          "elapsed_s": 368
+        },
+        {
+          "name": "Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "CI Gate",
+      "id": 160598076221,
+      "result": "success",
+      "start": "2026-12-26T11:46:34Z",
+      "end": "2026-12-26T11:46:38Z",
+      "elapsed_s": 4,
+      "offset_s": 5734,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Require every selected check to succeed",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    }
+  ],
+  "jobs_596": [
+    {
+      "name": "plan",
+      "id": 160744160143,
+      "result": "success",
+      "start": "2026-12-26T18:24:56Z",
+      "end": "2026-12-26T18:25:03Z",
+      "elapsed_s": 7,
+      "offset_s": 2,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 2
+        },
+        {
+          "name": "Test validation policy",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Detect change scope",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Check documentation encoding",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "driver-check (ubuntu-24.04)",
+      "id": 160744216684,
+      "result": "success",
+      "start": "2026-12-26T18:25:05Z",
+      "end": "2026-12-26T18:26:10Z",
+      "elapsed_s": 65,
+      "offset_s": 11,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 6
+        },
+        {
+          "name": "External browser driver checks",
+          "result": "success",
+          "elapsed_s": 53
+        },
+        {
+          "name": "Require driver checks",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "verify (ubuntu-24.04)",
+      "id": 160744216686,
+      "result": "success",
+      "start": "2026-12-26T18:25:05Z",
+      "end": "2026-12-26T18:28:40Z",
+      "elapsed_s": 215,
+      "offset_s": 11,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 3
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 5
+        },
+        {
+          "name": "Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 5
+        },
+        {
+          "name": "Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+          "result": "success",
+          "elapsed_s": 7
+        },
+        {
+          "name": "Test Docker publication tag policy",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Check Grafana dashboard metric contract",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Install and build UI",
+          "result": "success",
+          "elapsed_s": 7
+        },
+        {
+          "name": "Build embedded executable",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Native smoke",
+          "result": "success",
+          "elapsed_s": 5
+        },
+        {
+          "name": "Chrome account flows",
+          "result": "success",
+          "elapsed_s": 110
+        },
+        {
+          "name": "Install driver fixture dependencies",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "External browser driver against current native build",
+          "result": "success",
+          "elapsed_s": 4
+        },
+        {
+          "name": "External browser driver against published fixture",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Phase 05 native integration",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Docker build and recreation",
+          "result": "success",
+          "elapsed_s": 64
+        },
+        {
+          "name": "Require selected UI and browser driver checks",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "verify (windows-2025)",
+      "id": 160744216689,
+      "result": "success",
+      "start": "2026-12-26T18:25:05Z",
+      "end": "2026-12-26T18:29:42Z",
+      "elapsed_s": 277,
+      "offset_s": 11,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 9
+        },
+        {
+          "name": "Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 14
+        },
+        {
+          "name": "Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+          "result": "success",
+          "elapsed_s": 33
+        },
+        {
+          "name": "Test Docker publication tag policy",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Check Grafana dashboard metric contract",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Install and build UI",
+          "result": "success",
+          "elapsed_s": 24
+        },
+        {
+          "name": "Build embedded executable",
+          "result": "success",
+          "elapsed_s": 14
+        },
+        {
+          "name": "Native smoke",
+          "result": "success",
+          "elapsed_s": 3
+        },
+        {
+          "name": "Chrome account flows",
+          "result": "success",
+          "elapsed_s": 149
+        },
+        {
+          "name": "Install driver fixture dependencies",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "External browser driver against current native build",
+          "result": "success",
+          "elapsed_s": 24
+        },
+        {
+          "name": "External browser driver against published fixture",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Phase 05 native integration",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Docker build and recreation",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Require selected UI and browser driver checks",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 3
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "go-check (ubuntu-24.04)",
+      "id": 160744216709,
+      "result": "success",
+      "start": "2026-12-26T18:25:06Z",
+      "end": "2026-12-26T18:27:13Z",
+      "elapsed_s": 127,
+      "offset_s": 12,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 6
+        },
+        {
+          "name": "Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+          "result": "success",
+          "elapsed_s": 11
+        },
+        {
+          "name": "Build UI embed prerequisites",
+          "result": "success",
+          "elapsed_s": 6
+        },
+        {
+          "name": "Check Go",
+          "result": "success",
+          "elapsed_s": 96
+        },
+        {
+          "name": "Activity Log index experiment",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Transaction diagnostics experiment",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Fixed-work CPU attribution experiment",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Bulk variable read experiment",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Race detection",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Require selected Go checks",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "go-check (windows-2025)",
+      "id": 160744216744,
+      "result": "success",
+      "start": "2026-12-26T18:25:05Z",
+      "end": "2026-12-26T18:28:33Z",
+      "elapsed_s": 208,
+      "offset_s": 11,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 7
+        },
+        {
+          "name": "Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 7
+        },
+        {
+          "name": "Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+          "result": "success",
+          "elapsed_s": 29
+        },
+        {
+          "name": "Build UI embed prerequisites",
+          "result": "success",
+          "elapsed_s": 15
+        },
+        {
+          "name": "Check Go",
+          "result": "success",
+          "elapsed_s": 144
+        },
+        {
+          "name": "Activity Log index experiment",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Transaction diagnostics experiment",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Fixed-work CPU attribution experiment",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Bulk variable read experiment",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Race detection",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Require selected Go checks",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 2
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "driver-check (windows-2025)",
+      "id": 160744216784,
+      "result": "success",
+      "start": "2026-12-26T18:25:05Z",
+      "end": "2026-12-26T18:26:39Z",
+      "elapsed_s": 94,
+      "offset_s": 11,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 9
+        },
+        {
+          "name": "Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 5
+        },
+        {
+          "name": "External browser driver checks",
+          "result": "success",
+          "elapsed_s": 71
+        },
+        {
+          "name": "Require driver checks",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 2
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "import",
+      "id": 160744219292,
+      "result": "skipped",
+      "start": "2026-12-26T18:25:03Z",
+      "end": "2026-12-26T18:25:03Z",
+      "elapsed_s": null,
+      "offset_s": null,
+      "steps": []
+    },
+    {
+      "name": "consumers",
+      "id": 160744219742,
+      "result": "skipped",
+      "start": "2026-12-26T18:25:03Z",
+      "end": "2026-12-26T18:25:03Z",
+      "elapsed_s": null,
+      "offset_s": null,
+      "steps": []
+    },
+    {
+      "name": "CI Gate",
+      "id": 160745997065,
+      "result": "success",
+      "start": "2026-12-26T18:29:44Z",
+      "end": "2026-12-26T18:29:53Z",
+      "elapsed_s": 9,
+      "offset_s": 290,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 2
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 3
+        },
+        {
+          "name": "Require every selected check to succeed",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    }
+  ],
+  "jobs_605": [
+    {
+      "name": "plan",
+      "id": 161013959370,
+      "result": "success",
+      "start": "2026-12-27T07:14:03Z",
+      "end": "2026-12-27T07:14:10Z",
+      "elapsed_s": 7,
+      "offset_s": 2,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 2
+        },
+        {
+          "name": "Test validation policy",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Detect change scope",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Check documentation encoding",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "verify (ubuntu-24.04)",
+      "id": 161014009143,
+      "result": "success",
+      "start": "2026-12-27T07:14:12Z",
+      "end": "2026-12-27T07:18:20Z",
+      "elapsed_s": 248,
+      "offset_s": 11,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 6
+        },
+        {
+          "name": "Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+          "result": "success",
+          "elapsed_s": 12
+        },
+        {
+          "name": "Test Docker publication tag policy",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Check Grafana dashboard metric contract",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Install and build UI",
+          "result": "success",
+          "elapsed_s": 12
+        },
+        {
+          "name": "Build embedded executable",
+          "result": "success",
+          "elapsed_s": 2
+        },
+        {
+          "name": "Native smoke",
+          "result": "success",
+          "elapsed_s": 6
+        },
+        {
+          "name": "Chrome account flows",
+          "result": "success",
+          "elapsed_s": 117
+        },
+        {
+          "name": "Install driver fixture dependencies",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "External browser driver against current native build",
+          "result": "success",
+          "elapsed_s": 5
+        },
+        {
+          "name": "External browser driver against published fixture",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+          "result": "success",
+          "elapsed_s": 2
+        },
+        {
+          "name": "Phase 05 native integration",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Docker build and recreation",
+          "result": "success",
+          "elapsed_s": 77
+        },
+        {
+          "name": "Require selected UI and browser driver checks",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "driver-check (windows-2025)",
+      "id": 161014009170,
+      "result": "success",
+      "start": "2026-12-27T07:14:12Z",
+      "end": "2026-12-27T07:15:37Z",
+      "elapsed_s": 85,
+      "offset_s": 11,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 8
+        },
+        {
+          "name": "Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 7
+        },
+        {
+          "name": "External browser driver checks",
+          "result": "success",
+          "elapsed_s": 66
+        },
+        {
+          "name": "Require driver checks",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 2
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "go-check (ubuntu-24.04)",
+      "id": 161014009178,
+      "result": "success",
+      "start": "2026-12-27T07:14:12Z",
+      "end": "2026-12-27T07:16:08Z",
+      "elapsed_s": 116,
+      "offset_s": 11,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 5
+        },
+        {
+          "name": "Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+          "result": "success",
+          "elapsed_s": 10
+        },
+        {
+          "name": "Build UI embed prerequisites",
+          "result": "success",
+          "elapsed_s": 6
+        },
+        {
+          "name": "Check Go",
+          "result": "success",
+          "elapsed_s": 90
+        },
+        {
+          "name": "Activity Log index experiment",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Transaction diagnostics experiment",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Fixed-work CPU attribution experiment",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Bulk variable read experiment",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Race detection",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Require selected Go checks",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "driver-check (ubuntu-24.04)",
+      "id": 161014009188,
+      "result": "success",
+      "start": "2026-12-27T07:14:12Z",
+      "end": "2026-12-27T07:15:14Z",
+      "elapsed_s": 62,
+      "offset_s": 11,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 2
+        },
+        {
+          "name": "Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 6
+        },
+        {
+          "name": "External browser driver checks",
+          "result": "success",
+          "elapsed_s": 50
+        },
+        {
+          "name": "Require driver checks",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "verify (windows-2025)",
+      "id": 161014009217,
+      "result": "success",
+      "start": "2026-12-27T07:14:12Z",
+      "end": "2026-12-27T07:17:52Z",
+      "elapsed_s": 220,
+      "offset_s": 11,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 10
+        },
+        {
+          "name": "Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 6
+        },
+        {
+          "name": "Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+          "result": "success",
+          "elapsed_s": 28
+        },
+        {
+          "name": "Test Docker publication tag policy",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Check Grafana dashboard metric contract",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Install and build UI",
+          "result": "success",
+          "elapsed_s": 20
+        },
+        {
+          "name": "Build embedded executable",
+          "result": "success",
+          "elapsed_s": 12
+        },
+        {
+          "name": "Native smoke",
+          "result": "success",
+          "elapsed_s": 3
+        },
+        {
+          "name": "Chrome account flows",
+          "result": "success",
+          "elapsed_s": 120
+        },
+        {
+          "name": "Install driver fixture dependencies",
+          "result": "success",
+          "elapsed_s": 2
+        },
+        {
+          "name": "External browser driver against current native build",
+          "result": "success",
+          "elapsed_s": 14
+        },
+        {
+          "name": "External browser driver against published fixture",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Phase 05 native integration",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Docker build and recreation",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Require selected UI and browser driver checks",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 2
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "go-check (windows-2025)",
+      "id": 161014009246,
+      "result": "success",
+      "start": "2026-12-27T07:14:12Z",
+      "end": "2026-12-27T07:22:20Z",
+      "elapsed_s": 488,
+      "offset_s": 11,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 14
+        },
+        {
+          "name": "Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 9
+        },
+        {
+          "name": "Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+          "result": "success",
+          "elapsed_s": 38
+        },
+        {
+          "name": "Build UI embed prerequisites",
+          "result": "success",
+          "elapsed_s": 17
+        },
+        {
+          "name": "Check Go",
+          "result": "success",
+          "elapsed_s": 168
+        },
+        {
+          "name": "Activity Log index experiment",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Transaction diagnostics experiment",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Fixed-work CPU attribution experiment",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Bulk variable read experiment",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Race detection",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Require selected Go checks",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Post Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 2
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "consumers",
+      "id": 161014011140,
+      "result": "skipped",
+      "start": "2026-12-27T07:14:10Z",
+      "end": "2026-12-27T07:14:10Z",
+      "elapsed_s": null,
+      "offset_s": null,
+      "steps": []
+    },
+    {
+      "name": "import",
+      "id": 161014011416,
+      "result": "skipped",
+      "start": "2026-12-27T07:14:10Z",
+      "end": "2026-12-27T07:14:10Z",
+      "elapsed_s": null,
+      "offset_s": null,
+      "steps": []
+    },
+    {
+      "name": "CI Gate",
+      "id": 161016730863,
+      "result": "success",
+      "start": "2026-12-27T07:22:22Z",
+      "end": "2026-12-27T07:22:26Z",
+      "elapsed_s": 4,
+      "offset_s": 501,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Require every selected check to succeed",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    }
+  ],
+  "jobs_release13": [
+    {
+      "name": "validate",
+      "id": 161017192842,
+      "result": "success",
+      "start": "2026-12-27T07:23:44Z",
+      "end": "2026-12-27T07:23:54Z",
+      "elapsed_s": 10,
+      "offset_s": 2,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 2
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 3
+        },
+        {
+          "name": "Validate publication tag and main ancestry",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Select validation profile for exact tagged commit",
+          "result": "success",
+          "elapsed_s": 2
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "foundation / plan",
+      "id": 161017258023,
+      "result": "success",
+      "start": "2026-12-27T07:23:56Z",
+      "end": "2026-12-27T07:24:03Z",
+      "elapsed_s": 7,
+      "offset_s": 14,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Test validation policy",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Detect change scope",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Check documentation encoding",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "foundation / consumers",
+      "id": 161017305645,
+      "result": "success",
+      "start": "2026-12-27T07:24:05Z",
+      "end": "2026-12-27T07:38:55Z",
+      "elapsed_s": 890,
+      "offset_s": 23,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Pin Docker on disposable Ubuntu runner",
+          "result": "success",
+          "elapsed_s": 4
+        },
+        {
+          "name": "Run ./tools/exp-04.03/run.sh",
+          "result": "success",
+          "elapsed_s": 109
+        },
+        {
+          "name": "Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run ./tools/exp-04.05/run.sh",
+          "result": "success",
+          "elapsed_s": 351
+        },
+        {
+          "name": "Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run ./tools/exp-04.06/run.sh",
+          "result": "success",
+          "elapsed_s": 244
+        },
+        {
+          "name": "Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run ./tools/exp-04.07/run.sh",
+          "result": "success",
+          "elapsed_s": 173
+        },
+        {
+          "name": "Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "foundation / import",
+      "id": 161017305671,
+      "result": "success",
+      "start": "2026-12-27T07:24:05Z",
+      "end": "2026-12-27T07:30:22Z",
+      "elapsed_s": 377,
+      "offset_s": 23,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 2
+        },
+        {
+          "name": "Run ./tools/exp-04.04/run.sh",
+          "result": "success",
+          "elapsed_s": 372
+        },
+        {
+          "name": "Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "foundation / driver-check (ubuntu-24.04)",
+      "id": 161017305684,
+      "result": "success",
+      "start": "2026-12-27T07:24:06Z",
+      "end": "2026-12-27T07:25:06Z",
+      "elapsed_s": 60,
+      "offset_s": 24,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 3
+        },
+        {
+          "name": "Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 5
+        },
+        {
+          "name": "External browser driver checks",
+          "result": "success",
+          "elapsed_s": 46
+        },
+        {
+          "name": "Require driver checks",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "foundation / go-check (ubuntu-24.04)",
+      "id": 161017305701,
+      "result": "success",
+      "start": "2026-12-27T07:24:05Z",
+      "end": "2026-12-27T07:39:37Z",
+      "elapsed_s": 932,
+      "offset_s": 23,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 5
+        },
+        {
+          "name": "Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+          "result": "success",
+          "elapsed_s": 12
+        },
+        {
+          "name": "Build UI embed prerequisites",
+          "result": "success",
+          "elapsed_s": 7
+        },
+        {
+          "name": "Check Go",
+          "result": "success",
+          "elapsed_s": 98
+        },
+        {
+          "name": "Activity Log index experiment",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Transaction diagnostics experiment",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Fixed-work CPU attribution experiment",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Bulk variable read experiment",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Race detection",
+          "result": "success",
+          "elapsed_s": 804
+        },
+        {
+          "name": "Require selected Go checks",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "foundation / verify (ubuntu-24.04)",
+      "id": 161017305713,
+      "result": "success",
+      "start": "2026-12-27T07:24:05Z",
+      "end": "2026-12-27T07:42:03Z",
+      "elapsed_s": 1078,
+      "offset_s": 23,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 3
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 5
+        },
+        {
+          "name": "Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 4
+        },
+        {
+          "name": "Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+          "result": "success",
+          "elapsed_s": 8
+        },
+        {
+          "name": "Test Docker publication tag policy",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Check Grafana dashboard metric contract",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Install and build UI",
+          "result": "success",
+          "elapsed_s": 7
+        },
+        {
+          "name": "Build embedded executable",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Native smoke",
+          "result": "success",
+          "elapsed_s": 6
+        },
+        {
+          "name": "Chrome account flows",
+          "result": "success",
+          "elapsed_s": 111
+        },
+        {
+          "name": "Install driver fixture dependencies",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "External browser driver against current native build",
+          "result": "success",
+          "elapsed_s": 841
+        },
+        {
+          "name": "External browser driver against published fixture",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Phase 05 native integration",
+          "result": "success",
+          "elapsed_s": 24
+        },
+        {
+          "name": "Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Docker build and recreation",
+          "result": "success",
+          "elapsed_s": 63
+        },
+        {
+          "name": "Require selected UI and browser driver checks",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "foundation / driver-check (windows-2025)",
+      "id": 161017305716,
+      "result": "success",
+      "start": "2026-12-27T07:24:05Z",
+      "end": "2026-12-27T07:25:31Z",
+      "elapsed_s": 86,
+      "offset_s": 23,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 8
+        },
+        {
+          "name": "Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 6
+        },
+        {
+          "name": "External browser driver checks",
+          "result": "success",
+          "elapsed_s": 67
+        },
+        {
+          "name": "Require driver checks",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Post Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 2
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "foundation / go-check (windows-2025)",
+      "id": 161017305726,
+      "result": "success",
+      "start": "2026-12-27T07:24:05Z",
+      "end": "2026-12-27T07:27:25Z",
+      "elapsed_s": 200,
+      "offset_s": 23,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 6
+        },
+        {
+          "name": "Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 6
+        },
+        {
+          "name": "Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+          "result": "success",
+          "elapsed_s": 32
+        },
+        {
+          "name": "Build UI embed prerequisites",
+          "result": "success",
+          "elapsed_s": 18
+        },
+        {
+          "name": "Check Go",
+          "result": "success",
+          "elapsed_s": 133
+        },
+        {
+          "name": "Activity Log index experiment",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Transaction diagnostics experiment",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Fixed-work CPU attribution experiment",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Bulk variable read experiment",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Race detection",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Require selected Go checks",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 2
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "foundation / verify (windows-2025)",
+      "id": 161017305743,
+      "result": "success",
+      "start": "2026-12-27T07:24:05Z",
+      "end": "2026-12-27T07:48:55Z",
+      "elapsed_s": 1490,
+      "offset_s": 23,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 2
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 8
+        },
+        {
+          "name": "Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 6
+        },
+        {
+          "name": "Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+          "result": "success",
+          "elapsed_s": 28
+        },
+        {
+          "name": "Test Docker publication tag policy",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Check Grafana dashboard metric contract",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Install and build UI",
+          "result": "success",
+          "elapsed_s": 23
+        },
+        {
+          "name": "Build embedded executable",
+          "result": "success",
+          "elapsed_s": 13
+        },
+        {
+          "name": "Native smoke",
+          "result": "success",
+          "elapsed_s": 3
+        },
+        {
+          "name": "Chrome account flows",
+          "result": "success",
+          "elapsed_s": 141
+        },
+        {
+          "name": "Install driver fixture dependencies",
+          "result": "success",
+          "elapsed_s": 2
+        },
+        {
+          "name": "External browser driver against current native build",
+          "result": "success",
+          "elapsed_s": 1216
+        },
+        {
+          "name": "External browser driver against published fixture",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Phase 05 native integration",
+          "result": "success",
+          "elapsed_s": 42
+        },
+        {
+          "name": "Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Docker build and recreation",
+          "result": "skipped",
+          "elapsed_s": null
+        },
+        {
+          "name": "Require selected UI and browser driver checks",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 3
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "foundation / CI Gate",
+      "id": 161025437171,
+      "result": "success",
+      "start": "2026-12-27T07:48:57Z",
+      "end": "2026-12-27T07:49:02Z",
+      "elapsed_s": 5,
+      "offset_s": 1515,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 2
+        },
+        {
+          "name": "Require every selected check to succeed",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 0
+        }
+      ]
+    },
+    {
+      "name": "publish",
+      "id": 161025475904,
+      "result": "success",
+      "start": "2026-12-27T07:49:05Z",
+      "end": "2026-12-27T07:50:32Z",
+      "elapsed_s": 87,
+      "offset_s": 1523,
+      "steps": [
+        {
+          "name": "Set up job",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Resolve Docker Hub target and validate secret configuration",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Embed publication version and build once",
+          "result": "success",
+          "elapsed_s": 42
+        },
+        {
+          "name": "Smoke test the exact versioned image before registry access",
+          "result": "success",
+          "elapsed_s": 28
+        },
+        {
+          "name": "Check fixed tags",
+          "result": "success",
+          "elapsed_s": 1
+        },
+        {
+          "name": "Authenticate and push tested image",
+          "result": "success",
+          "elapsed_s": 11
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "result": "success",
+          "elapsed_s": 0
+        },
+        {
+          "name": "Complete job",
+          "result": "success",
+          "elapsed_s": 1
+        }
+      ]
+    }
+  ]
+}
