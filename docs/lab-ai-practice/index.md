@@ -53,6 +53,18 @@ AI 的出现，让这种情况逐渐发生了变化。
 
 GitHub：[valuetodays/pointgrain](https://github.com/valuetodays/pointgrain)
 
+### EnvShelf · 轻量级环境变量管理工具
+
+一个采用 Go、Vue 和 SQLite 研发的轻量级、自托管环境变量管理工具，面向个人开发者及小型团队。
+
+它关注的是不同部署环境下的配置管理：在 Web 界面维护项目及环境变量，在 CI/CD 或服务部署时通过 Access Token 下载对应的 `.env` 文件，再配合 Docker Compose 启动业务服务。
+
+这次研发从实际使用场景出发，探索如何在保持软件简单、易于部署的同时，做好安全控制、性能验证和自动化测试，以及如何根据使用频率确定优化优先级，在工程质量与研发效率之间作出取舍。
+
+首个正式发行版 [v0.0.2](https://github.com/valuetodays/envshelf/releases/tag/v0.0.2) 已发布，代码、设计文档、性能实验记录及 Docker 镜像均已公开。
+
+GitHub：[valuetodays/envshelf](https://github.com/valuetodays/envshelf)
+
 ## 这里会记录什么？
 
 - 从一个想法到一个项目的过程。
