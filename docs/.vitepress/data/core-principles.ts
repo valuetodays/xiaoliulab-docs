@@ -10,7 +10,7 @@ export interface CorePrincipleDefinition {
 export const corePrinciples: CorePrincipleDefinition[] = [
   {
     code: 'boundary',
-    lastUpdated: '2026-12-27T17:13:00+08:00',
+    lastUpdated: '2026-12-28T18:04:53+08:00',
     name: '边界',
     color: '#409EFF',
     description: '遇到复杂系统，先想清楚谁和谁应该分开，以及各自负责什么。',
@@ -24,7 +24,7 @@ export const corePrinciples: CorePrincipleDefinition[] = [
   },
   {
     code: 'reproducible',
-    lastUpdated: '2026-12-27T17:13:00+08:00',
+    lastUpdated: '2026-12-28T18:04:53+08:00',
     name: '复现',
     color: '#E6A23C',
     description: '一次成功不是证据，能够重复验证，结论才更可靠。',
@@ -38,7 +38,7 @@ export const corePrinciples: CorePrincipleDefinition[] = [
   },
   {
     code: 'restraint',
-    lastUpdated: '2026-12-27T17:13:00+08:00',
+    lastUpdated: '2026-12-28T18:04:53+08:00',
     name: '克制',
     color: '#909399',
     description: '没有充分理由时不强行动作，不为了使用资源而制造动作。',

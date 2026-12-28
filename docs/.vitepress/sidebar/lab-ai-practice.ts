@@ -22,6 +22,16 @@ export const labAiPracticeSidebar: DefaultTheme.SidebarItem[] = [
           { text: 'CI 优化', link: '/lab-ai-practice/envshelf/ci-optimization' },
         ],
       },
+      {
+        text: 'DateTime Lab',
+        collapsed: false,
+        items: [
+          { text: '项目介绍', link: '/lab-ai-practice/datetime-lab/introduction' },
+          { text: '配置实践', link: '/lab-ai-practice/datetime-lab/configuration' },
+          { text: '编码实践', link: '/lab-ai-practice/datetime-lab/coding' },
+          { text: '实验验证', link: '/lab-ai-practice/datetime-lab/experiments' },
+        ],
+      },
     ],
   },
 ];

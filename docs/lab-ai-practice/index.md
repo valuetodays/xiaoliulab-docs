@@ -69,6 +69,16 @@ GitHub：[valuetodays/pointgrain](https://github.com/valuetodays/pointgrain)
 
 GitHub：[valuetodays/envshelf](https://github.com/valuetodays/envshelf)
 
+### DateTime Lab · 日期与时间处理研究
+
+日期与时间处理是后端开发中经常遇到的问题。实际项目应该怎么配置、怎么写代码，才能在运行环境的默认时区改变后，仍然得到正确且一致的业务结果？我用 DateTime Lab 研究这个问题。
+
+我借助 AI 设计实验方案、编写实验代码、实现自动化验证、分析实验数据，并把经过验证的结果整理为《Java 后端日期与时间管理工程规范 V1.0》。研究目标由我确定，实验方案由我审查，实验也由我实际执行并确认结论。AI 降低了我作为个人开发者开展这类系统性技术研究的成本。
+
+- [DateTime Lab：借助 AI 研究日期与时间处理问题](/lab-ai-practice/datetime-lab/introduction)
+
+GitHub：[valuetodays/datetime-lab](https://github.com/valuetodays/datetime-lab)
+
 ## 这里会记录什么？
 
 - 从一个想法到一个项目的过程。
